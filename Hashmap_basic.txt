@@ -1,0 +1,28 @@
+import java.util.*;
+class Hashmap_basic
+{
+	static Scanner sc = new Scanner(System.in);
+	public static  void main(String []args)
+	{
+		HashMap<String,String> hs =new HashMap<>();
+		hs.put("Abhi","91-1234567890");
+		hs.put("balu","91-1133567890");
+		hs.put("goutham","91-1134467890");
+		hs.put("pranay","91-1000510005");
+		
+	while(true)
+	{
+		
+		System.out.println("Enter name: ");
+		String name=sc.next();
+		
+		if(hs.containsKey(name))
+		{
+			System.out.println("Contact number is: "+hs.get(name));
+			break;
+		}
+		else System.out.println("Contact not found!");
+		
+	}
+	}
+}
